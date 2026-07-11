@@ -1,0 +1,109 @@
+{
+  "theme_strategy": {
+    "art_direction": "Constructed Elegance. A tension between raw civil construction (concrete, structure) and refined interior finishes (warmth, light, plaster). Emphasizes editorial, Awwwards-level design.",
+    "theme": "Light theme default. Warm, tactile, and structured."
+  },
+  "typography": {
+    "primary_heading": {
+      "font": "Cormorant Garamond",
+      "weights": ["300", "400", "500", "600"],
+      "usage": "Hero typography, manifesto chapters, large quotes. MUST be used with tracking-tight or tracking-tighter."
+    },
+    "secondary_body": {
+      "font": "Manrope",
+      "weights": ["400", "500", "700"],
+      "usage": "Utility text, navigation, rate cards, small labels, and body copy. Provides geometric contrast to the serif."
+    },
+    "rules": [
+      "Never use default generic sans-serif fonts for headings.",
+      "Headings should use fluid typography (e.g., clamp or text-5xl md:text-7xl) but never exceed text-8xl.",
+      "Use tracking-[0.2em] uppercase for overlines, labels, and small navigational cues."
+    ]
+  },
+  "colors": {
+    "background": {
+      "base": "#F3F2EE",
+      "surface": "#EBEAE4",
+      "inverted": "#121212"
+    },
+    "text": {
+      "primary": "#1A1A18",
+      "secondary": "#5E5E5A",
+      "inverted": "#F3F2EE"
+    },
+    "accents": {
+      "terracotta": "#B24C38",
+      "concrete": "#8A8B86"
+    },
+    "rules": [
+      "NO GRADIENTS. Use solid colors with noise/grain textures if needed.",
+      "Maintain a strictly controlled palette. UI elements should primarily be monochrome, using terracotta only for subtle highlights or interaction states."
+    ]
+  },
+  "layout_and_grids": {
+    "spacing": "Generous spacing. Use py-24, py-32, or py-40 for section gaps. Allow elements to breathe.",
+    "bento_tetris_grid": "For the projects portfolio, use a 12-column grid. Combine spans like col-span-8 and col-span-4 to create asymmetry and tension. Do not perfectly align bottom edges of all images.",
+    "container": "Use px-6 md:px-12 for page padding, rather than centered max-w-7xl containers, to achieve a wide editorial look.",
+    "image_treatment": "Spotlight, clipped frames. Do not use full-screen edge-to-edge images for the hero. Instead, use a tightly clipped container (e.g., w-[90%] md:w-[60%] mx-auto) to frame the photography."
+  },
+  "motion_and_interactions": {
+    "scroll": "MANDATORY: Implement @studio-freight/react-lenis for momentum scrolling.",
+    "hero_reveal": "MANDATORY: Kinetic text reveal using framer-motion. Text lines should be wrapped in overflow-hidden containers, translating Y from 100% to 0% on load. Ease: [0.76, 0, 0.24, 1], Duration: 1s to 1.5s.",
+    "parallax": "The main hero image and portfolio images should have a subtle Y-axis parallax effect on scroll via framer-motion (useScroll, useTransform).",
+    "marquee": "Use react-fast-marquee. Very slow speed. Text: 'KUMAVAT AIDANRAM — CIVIL & INTERIOR EXCELLENCE —'. Font: Manrope Uppercase or Cormorant Garamond."
+  },
+  "key_components": {
+    "hero": "Massive typographic headline ('Kumavat Aidanram' or 'Crafting Space & Structure'). Masked line reveal. Below it, an architectural image inside a clipped frame that scales slightly down/up on scroll.",
+    "manifesto_chapters": "Numbered editorial sections. Layout: Large number (e.g., [ 01 ]) on the left, philosophical text on the right. E.g., '01 / The Foundation - Civil engineering is the silent strength...'",
+    "services_rates": "Brutalist list layout. A table-like structure using flexbox/grid. Columns: Service Name | Category | Rate (e.g., '₹1200 / sq.ft'). Separated by thin dark borders (border-black/20).",
+    "projects_gallery": "Asymmetrical masonry-style grid. Hovering over images slightly darkens them and reveals a 'View Project' label attached to the cursor or centered.",
+    "contact_form": "Minimalist inputs. border-b only, no full boxes. Floating labels or stark placeholders."
+  },
+  "images": [
+    {
+      "url": "https://images.unsplash.com/photo-1564078516393-cf04bd966897",
+      "category": "Hero Parallax Image",
+      "description": "Luxurious tall window living room. Perfect for the central clipped frame parallax."
+    },
+    {
+      "url": "https://images.pexels.com/photos/3964666/pexels-photo-3964666.jpeg",
+      "category": "Manifesto / Texture",
+      "description": "Raw concrete texture. Use as a background or framed image in the Civil works/Foundation chapter."
+    },
+    {
+      "url": "https://images.pexels.com/photos/13068366/pexels-photo-13068366.jpeg",
+      "category": "Projects Portfolio",
+      "description": "Sleek modern office interior. Showcase for Commercial Interior work."
+    },
+    {
+      "url": "https://images.pexels.com/photos/37779771/pexels-photo-37779771.jpeg",
+      "category": "About / Team",
+      "description": "Architect/Worker on site. Grounded, real, showcasing the civil work aspect."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1724582586529-62622e50c0b3",
+      "category": "Projects Portfolio",
+      "description": "Minimalist modern living room. Showcase for Residential Interior work."
+    }
+  ],
+  "accessibility_and_testing": {
+    "contrast": "Ensure text over images has sufficient contrast (use scrims or text-shadow if absolutely necessary, but prefer clean backgrounds).",
+    "data_testid": "MANDATORY: Add data-testid attributes to all interactive elements (e.g., 'contact-submit-btn', 'nav-link-projects')."
+  },
+  "instructions_to_main_agent": [
+    "Install required dependencies: framer-motion, @studio-freight/react-lenis, react-fast-marquee, lucide-react.",
+    "Do NOT use generic UI libraries for the main layout. Use raw Tailwind CSS to achieve the bespoke, asymmetrical Awwwards aesthetic.",
+    "Add font imports for 'Cormorant Garamond' and 'Manrope' from Google Fonts in index.html or global CSS.",
+    "Structure the app into distinct sections: Hero (with load animation), Marquee, Manifesto (Numbered Chapters), Services (Rate Card), Projects (Grid), and Footer/Contact.",
+    "For the Rate Card, use realistic Indian pricing contexts (e.g., 'Premium Interior - ₹2500/sq.ft', 'Civil Construction - ₹1800/sq.ft').",
+    "Focus heavily on the on-load animation (staggered text reveal) and the smooth scrolling feel."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You MUST NOT apply universal transitions (e.g., transition: all). Add specific transitions.",
+    "Do not center align the app container. No '.App { text-align: center; }'.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "NEVER use placeholder text for images. Use the provided URLs.",
+    "Apply data-testid to key elements.",
+    "Avoid generic, 'on-distribution' AI slop. Create depth and tension with layout and typography."
+  ]
+}
