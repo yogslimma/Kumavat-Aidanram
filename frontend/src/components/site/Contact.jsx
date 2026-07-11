@@ -47,7 +47,7 @@ export default function Contact() {
     try {
       await createInquiry(form);
       setSent(true);
-      toast.success("Enquiry received. We'll be in touch within 48 hours.");
+      toast.success("Enquiry received. We'll be in touch within 24 hours.");
       setForm({ name: "", email: "", phone: "", project_type: "", budget: "", message: "" });
     } catch (err) {
       toast.error(err?.response?.data?.detail || "Something went wrong.");
@@ -207,7 +207,7 @@ export default function Contact() {
 
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6 pt-4 border-t border-white/10">
             <p className="text-white/50 text-sm max-w-md">
-              We reply personally within two working days. No sales funnels, no
+              We reply personally within 24 hours. No sales funnels, no
               auto-responders.
             </p>
             <button

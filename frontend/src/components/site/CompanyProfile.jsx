@@ -17,15 +17,16 @@ const values = [
     title: "Professionalism",
     body:
       "Our trained team — including administration — ensures that projects work on time, on scope and on budget. Working well as a team, we are efficient when we are on site, and we will leave sites tidy on completion.",
-    stat: "48 hrs",
+    stat: "24 hrs",
     statLabel: "Reply promise for every enquiry",
   },
 ];
 
 const turnover = [
-  { year: "FY 22–23", value: "₹ 1.5 Cr", pct: 60 },
-  { year: "FY 23–24", value: "₹ 1.8 Cr", pct: 78 },
-  { year: "FY 24–25", value: "₹ 2.0 Cr", pct: 92 },
+  { year: "FY 22–23", value: "₹ 1.5 Cr", pct: 42 },
+  { year: "FY 23–24", value: "₹ 1.8 Cr", pct: 52 },
+  { year: "FY 24–25", value: "₹ 2.0 Cr", pct: 58 },
+  { year: "FY 25–26", value: "₹ 3.5 Cr", pct: 100 },
 ];
 
 export default function CompanyProfile() {

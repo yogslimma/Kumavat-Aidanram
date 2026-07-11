@@ -105,7 +105,7 @@ export default function DiscussProject() {
 
         <p className="mt-10 text-sm text-[#5e5e5a] max-w-lg leading-relaxed">
           Every quotation begins with a free site visit and measured drawing.
-          We reply personally within 48 hours — no sales funnels.
+          We reply personally within 24 hours — no sales funnels.
         </p>
       </div>
     </section>

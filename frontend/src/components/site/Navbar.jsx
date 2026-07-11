@@ -30,12 +30,12 @@ export default function Navbar() {
         }`}
       >
         <div className="flex items-center justify-between px-6 md:px-12 py-4 md:py-5">
-          <a href="#top" data-testid="nav-logo" className="flex flex-col leading-none">
-            <span className="font-serif-display font-semibold text-2xl md:text-[32px] tracking-[-0.02em] uppercase text-[#1a1a18]">
-              KUMAVAT
+          <a href="#top" data-testid="nav-logo" className="flex flex-col leading-[0.9]">
+            <span className="font-serif-display font-bold text-[26px] md:text-[38px] tracking-[-0.02em] uppercase text-[#1a1a18]">
+              KUMAVAT AIDANRAM
             </span>
-            <span className="font-mono-label text-[#5e5e5a] mt-1 text-[10px] md:text-[11px]">
-              Aidanram · Interiors
+            <span className="font-mono-label text-[#5e5e5a] mt-1.5 text-[10px] md:text-[11px]">
+              Interiors · Since 1995
             </span>
           </a>
 
