@@ -63,8 +63,8 @@ export default function Projects() {
         <div className="col-span-12 md:col-span-8">
           <h2 className="font-serif-display text-4xl md:text-6xl leading-[1.05] tracking-tighter">
             Six rooms and a warehouse, chosen from{" "}
-            <em className="italic text-[#b24c38]">one hundred and sixty-two</em>{" "}
-            completed projects.
+            <em className="italic text-[#b24c38]">twenty-five thousand</em>{" "}
+            completed projects since 1995.
           </h2>
         </div>
       </div>

@@ -51,7 +51,7 @@ export default function Navbar() {
           </nav>
 
           <div className="hidden md:flex items-center gap-6">
-            <span className="font-mono-label text-[#5e5e5a]">EST. 1998</span>
+            <span className="font-mono-label text-[#5e5e5a]">EST. 1995</span>
             <a
               href="#contact"
               data-testid="nav-cta"

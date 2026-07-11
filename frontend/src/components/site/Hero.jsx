@@ -81,7 +81,7 @@ export default function Hero() {
           <p className="text-[15px] md:text-base leading-relaxed text-[#1a1a18] max-w-sm">
             We are Kumavat Aidanram — a civil &amp; interior atelier building
             residences, ateliers and industrial shells across Rajasthan.
-            Twenty-eight years of work,{" "}
+            Thirty-one years of work,{" "}
             <em className="font-serif-display italic text-[#b24c38]">
               one measured line at a time.
             </em>
@@ -115,8 +115,8 @@ export default function Hero() {
         className="mt-16 md:mt-24 grid grid-cols-2 md:grid-cols-4 gap-y-8 border-t hairline pt-8"
       >
         {[
-          ["162", "Projects delivered"],
-          ["28", "Years in craft"],
+          ["25K+", "Projects delivered"],
+          ["31", "Years in craft"],
           ["4.2M", "Sq.ft executed"],
           ["11", "Master craftsmen on staff"],
         ].map(([num, label]) => (
