@@ -1,34 +1,42 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
-}
+/* Component-level styles for Kumavat Aidanram */
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
-}
-
-.App-header {
-    background-color: #0f0f10;
+.App {
     min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+    background: var(--bg);
+    color: var(--ink);
 }
 
-.App-link {
-    color: #61dafb;
+/* Rate row hover */
+.rate-row {
+    transition:
+        padding 0.5s cubic-bezier(0.76, 0, 0.24, 1),
+        background-color 0.5s ease;
+}
+.rate-row:hover {
+    padding-left: 1.25rem;
+    background: rgba(178, 76, 56, 0.05);
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+/* Project card image */
+.project-frame {
+    position: relative;
+    overflow: hidden;
+    background: var(--bg-surface);
+}
+.project-frame img {
+    transition: transform 1.2s cubic-bezier(0.76, 0, 0.24, 1);
+    will-change: transform;
+}
+.project-frame:hover img {
+    transform: scale(1.04);
+}
+
+/* Editorial nav link */
+.nav-link {
+    position: relative;
+    font-family: "Manrope", sans-serif;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 500;
 }

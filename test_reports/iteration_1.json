@@ -1,0 +1,29 @@
+{
+  "summary": "First-finish smoke pass for Kumavat Aidanram studio site. Backend: all 9 endpoint checks (root, projects list+filter+by-id, rates, testimonials, POST/GET inquiries with validation) returned expected data and status codes. Frontend: hero copy, editorial marquee, 3 manifesto chapters, 6 project cards with working category filters, 8 rate cards with Interior/Civil filters on #121212 dark background, testimonials carousel cycling all 3 quotes, contact form success toast + 'Received' button state, empty-form validation toast, and 'Start a Project' CTA scroll-to-contact all verified.",
+  "tested_scope": ["frontend", "backend", "integration"],
+  "passed": [
+    "GET /api/ returns {studio:'Kumavat Aidanram', status:'ok'}",
+    "GET /api/projects returns 6 projects with required keys",
+    "GET /api/projects?category=Residential returns 2 Residential-only projects",
+    "GET /api/projects/p-01 returns Villa Serai",
+    "GET /api/rates returns 8 items across Interior and Civil",
+    "GET /api/testimonials returns 3 items",
+    "POST /api/inquiries (valid) returns 200 with id and created_at",
+    "POST /api/inquiries (missing required) returns 422",
+    "GET /api/inquiries returns just-created inquiry",
+    "Hero renders 'Crafting space and structure in equal measure.' text",
+    "Editorial marquee visible",
+    "Manifesto shows chapters 01/02/03",
+    "Projects grid = 6 cards; residential filter -> 2, civil filter -> 1",
+    "Services on rgb(18,18,18) #121212; 8 rate items; Interior filter -> 4, Civil filter -> 4",
+    "Testimonials next button cycles through 3 distinct quotes",
+    "Contact form POST succeeds -> 'Enquiry received. We'll be in touch within 48 hours.' toast + button 'RECEIVED ✓'",
+    "Empty contact submit shows 'Name, email and a message are required.' error toast",
+    "'Start a Project' CTA scrolls to contact section (scrollY ~9971, contact form visible)"
+  ],
+  "failed": [],
+  "action_items": [],
+  "success_rate": {"backend": "100%", "frontend": "100%"},
+  "retest_needed": false,
+  "full_testing_deferred": true
+}
