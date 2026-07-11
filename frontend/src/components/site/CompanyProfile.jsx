@@ -39,7 +39,7 @@ export default function CompanyProfile() {
       <div className="grid grid-cols-12 gap-8 mb-16">
         <div className="col-span-12 md:col-span-4">
           <p className="font-mono-label text-[#8a8b86]">
-            [ 04 / Studio Profile ]
+            [ 04 / Firm Profile ]
           </p>
         </div>
         <div className="col-span-12 md:col-span-8">
@@ -88,15 +88,15 @@ export default function CompanyProfile() {
       <div className="grid grid-cols-12 gap-8 items-end">
         <div className="col-span-12 md:col-span-4">
           <p className="font-mono-label text-[#8a8b86] mb-2">
-            [ Studio Growth ]
+            [ Firm Growth ]
           </p>
           <h3 className="font-serif-display text-3xl md:text-4xl tracking-tight">
             Turnover, honest and{" "}
             <em className="italic text-[#b24c38]">on the record</em>.
           </h3>
           <p className="text-white/60 text-sm mt-4 max-w-xs leading-relaxed">
-            Turnover reported from the studio's own books, updated at the
-            close of each financial year.
+            Turnover as per our firm's records, updated at the close of each
+            financial year.
           </p>
         </div>
 

@@ -306,7 +306,7 @@ CLIENT_LOGOS = [
 # ---------- Routes ----------
 @api_router.get("/")
 async def root():
-    return {"studio": "Kumavat Aidanram Interiors", "status": "ok"}
+    return {"firm": "Kumavat Aidanram Interiors", "status": "ok"}
 
 
 @api_router.get("/company")
@@ -317,8 +317,8 @@ async def get_company():
         "founded_year": 1995,
         "tagline": "Storytellers of spaces, creators of atmospheres, builders of dreams.",
         "story": [
-            "The studio began in 1995 in a single rented room in Mira Road with two carpenters, a set of hand tools, and a stubborn belief that Indian craftsmanship was ready to serve Mumbai's most demanding corporate boardrooms and family homes.",
-            "Thirty-one years later, Kumavat Aidanram Interiors is a team of twenty-five skilled and passionate craftspeople — plasterers, electricians, tilers, painters, joiners, project managers and admin staff — working out of our studio in Mira Road, Thane.",
+            "The firm began in 1995 in a single rented room in Mira Road with two carpenters, a set of hand tools, and a stubborn belief that Indian craftsmanship was ready to serve Mumbai's most demanding corporate boardrooms and family homes.",
+            "Thirty-one years later, Kumavat Aidanram Interiors is a team of twenty-five skilled and passionate craftspeople — plasterers, electricians, tilers, painters, joiners, project managers and admin staff — working out of two offices in Mira Road and Ghatkopar.",
             "We have delivered more than 25,000 projects across Mumbai, Thane and Navi Mumbai — from a Nike flagship in Bandra to Tagros Chemicals' 40-seat boardroom, from private residences in Powai to Apotex and Pfizer offices.",
             "Our two beliefs have never changed. First: we access only quality products and materials, with full technical support from the manufacturers. Second: we run projects on time, on scope and on budget, and leave sites tidier than we found them.",
         ],

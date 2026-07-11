@@ -42,7 +42,7 @@ export default function Manifesto() {
         </div>
         <div className="col-span-12 md:col-span-8">
           <h2 className="font-serif-display text-4xl md:text-6xl leading-[1.05] tracking-tighter max-w-3xl">
-            A studio is a set of stubborn beliefs made physical. Ours,{" "}
+            A firm is a set of stubborn beliefs made physical. Ours,{" "}
             <em className="italic text-[#b24c38]">written down</em>, in order.
           </h2>
         </div>

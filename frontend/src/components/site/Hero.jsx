@@ -44,7 +44,7 @@ export default function Hero() {
         transition={{ delay: 0.3, duration: 0.8, ease }}
         className="flex items-center justify-between font-mono-label text-[#5e5e5a]"
       >
-        <span>[ Studio No. 07 — Mira Road, Thane ]</span>
+        <span>[ Office No. 07 — Mira Road, Thane ]</span>
         <span className="hidden sm:inline">Interior ✦ Painting ✦ Electrical ✦ Tiles ✦ Flooring ✦ Civil</span>
         <span>2026 — Portfolio Vol. IX</span>
       </motion.div>

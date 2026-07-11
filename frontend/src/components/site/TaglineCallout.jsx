@@ -18,7 +18,7 @@ export default function TaglineCallout() {
       <div className="grid grid-cols-12 gap-8">
         <div className="col-span-12 md:col-span-3">
           <p className="font-mono-label text-[#5e5e5a] mb-6">
-            [ Studio Manifesto ]
+            [ Firm Manifesto ]
           </p>
           <p className="text-[#5e5e5a] text-sm max-w-xs leading-relaxed">
             Written on our first office wall in Mira Road, 1995. Still the

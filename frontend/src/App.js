@@ -23,7 +23,7 @@ import "@/App.css";
 function App() {
   useLenis();
   useEffect(() => {
-    document.title = "Kumavat Aidanram · Civil & Interior Studio";
+    document.title = "Kumavat Aidanram · Interior & Civil Contracting Firm";
   }, []);
 
   return (

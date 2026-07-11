@@ -16,7 +16,7 @@ export default function Footer() {
         </div>
 
         <div className="col-span-6 md:col-span-2">
-          <p className="font-mono-label text-white/50 mb-4">Studio</p>
+          <p className="font-mono-label text-white/50 mb-4">Firm</p>
           <ul className="space-y-2 font-mono-label text-white">
             <li><a className="hover-underline" href="#work">Work</a></li>
             <li><a className="hover-underline" href="#services">Services</a></li>

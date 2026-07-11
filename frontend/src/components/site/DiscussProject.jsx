@@ -74,7 +74,7 @@ export default function DiscussProject() {
                 Talk in person
               </p>
               <p className="font-serif-display text-2xl md:text-3xl italic">
-                Call the Studio
+                Call the Firm
               </p>
               <p className="font-mono-label mt-3 group-hover:text-white/70">
                 Mon–Sat · 10–7
@@ -93,7 +93,7 @@ export default function DiscussProject() {
                 Write in detail
               </p>
               <p className="font-serif-display text-2xl md:text-3xl italic">
-                Email the Studio
+                Email the Firm
               </p>
               <p className="font-mono-label mt-3 group-hover:text-white/70">
                 aidanramk@gmail.com

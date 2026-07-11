@@ -162,7 +162,7 @@ export default function Contact() {
                 data-testid="contact-email"
                 value={form.email}
                 onChange={update("email")}
-                placeholder="you@studio.com"
+                placeholder="you@company.com"
                 className="input"
                 type="email"
               />
