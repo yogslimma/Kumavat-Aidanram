@@ -24,7 +24,7 @@ export default function Services() {
       <div className="grid grid-cols-12 gap-8 mb-16 md:mb-20">
         <div className="col-span-12 md:col-span-4">
           <p className="font-mono-label text-[#8a8b86]">
-            [ 04 / Services & Rates ]
+            [ 06 / Services & Rates ]
           </p>
         </div>
         <div className="col-span-12 md:col-span-8">

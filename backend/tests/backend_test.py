@@ -42,6 +42,18 @@ def test_rates_21_items_range_prices():
         assert "₹" in x["rate"], f"Rate missing ₹: {x['rate']}"
 
 
+# ---------- Rate r-13 Home Automation Add-on ----------
+def test_rate_r13_home_automation_add_on():
+    r = requests.get(f"{API}/rates", timeout=30)
+    assert r.status_code == 200
+    data = r.json()
+    r13 = next((x for x in data if x["id"] == "r-13"), None)
+    assert r13 is not None, "r-13 missing"
+    assert r13["rate"] == "₹ 2,500+", f"r-13 rate={r13['rate']}"
+    assert r13["unit"] == "add-on / sq.ft", f"r-13 unit={r13['unit']}"
+    assert not r13["rate"].startswith("+ ₹"), "old format leaked"
+
+
 # ---------- Clients ----------
 def test_clients_at_least_50():
     r = requests.get(f"{API}/clients", timeout=30)

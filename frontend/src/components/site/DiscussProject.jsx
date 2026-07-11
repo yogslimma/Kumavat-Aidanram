@@ -19,7 +19,7 @@ export default function DiscussProject() {
           transition={{ duration: 0.7, ease }}
           className="font-mono-label text-[#5e5e5a] mb-8"
         >
-          [ 07 / Let's Talk ]
+          [ 08 / Let's Talk ]
         </motion.p>
 
         <motion.h2

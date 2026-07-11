@@ -5,8 +5,10 @@ import useLenis from "@/hooks/useLenis";
 import Navbar from "@/components/site/Navbar";
 import Hero from "@/components/site/Hero";
 import EditorialMarquee from "@/components/site/EditorialMarquee";
+import TaglineCallout from "@/components/site/TaglineCallout";
 import About from "@/components/site/About";
 import Clients from "@/components/site/Clients";
+import CompanyProfile from "@/components/site/CompanyProfile";
 import Manifesto from "@/components/site/Manifesto";
 import Services from "@/components/site/Services";
 import Projects from "@/components/site/Projects";
@@ -30,8 +32,10 @@ function App() {
       <main>
         <Hero />
         <EditorialMarquee />
+        <TaglineCallout />
         <About />
         <Clients />
+        <CompanyProfile />
         <Manifesto />
         <Projects />
         <Services />

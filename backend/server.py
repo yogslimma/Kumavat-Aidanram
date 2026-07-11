@@ -222,7 +222,7 @@ SEED_RATES: List[RateItem] = [
              unit="per point", rate="₹ 1,650 – 2,800",
              notes="Fixture + driver + dimmer"),
     RateItem(id="r-13", service="Home Automation Add-on", category="Electrical",
-             unit="per sq.ft", rate="+ ₹ 2,500",
+             unit="add-on / sq.ft", rate="₹ 2,500+",
              notes="Voice / app-controlled lights, curtains, AC"),
     # Tiles & Flooring
     RateItem(id="r-14", service="Ceramic Floor Tiles (laid)", category="Flooring",

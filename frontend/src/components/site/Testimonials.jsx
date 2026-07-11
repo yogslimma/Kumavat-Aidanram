@@ -22,7 +22,7 @@ export default function Testimonials() {
     >
       <div className="grid grid-cols-12 gap-8 mb-16">
         <div className="col-span-12 md:col-span-4">
-          <p className="font-mono-label text-[#5e5e5a]">[ 06 / Voices ]</p>
+          <p className="font-mono-label text-[#5e5e5a]">[ 07 / Voices ]</p>
         </div>
         <div className="col-span-12 md:col-span-8">
           <h2 className="font-serif-display text-4xl md:text-5xl tracking-tighter leading-[1.05]">

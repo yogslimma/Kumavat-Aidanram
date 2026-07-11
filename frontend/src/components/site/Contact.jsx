@@ -66,7 +66,7 @@ export default function Contact() {
         {/* Left: Address & meta */}
         <div className="col-span-12 md:col-span-4 space-y-14">
           <div>
-            <p className="font-mono-label text-white/50 mb-6">[ 07 / Contact ]</p>
+            <p className="font-mono-label text-white/50 mb-6">[ 09 / Contact ]</p>
             <h2 className="font-serif-display text-5xl md:text-6xl leading-[1] tracking-tighter">
               Start a{" "}
               <em className="italic text-[#b24c38]">project</em>.
