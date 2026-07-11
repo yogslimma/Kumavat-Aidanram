@@ -1,29 +1,47 @@
-# Kumavat Aidanram — Product Requirements
+# Kumavat Aidanram Interiors — PRD
 
-## Original problem statement
-"Make an interior and civil work website that show work rate client projects etc"
-Company: Kumavat Aidanram (Interior & Civil work studio, Rajasthan, India).
-Directive: Awwwards-level design (masked hero reveal, editorial marquee, manifesto chapters, framer-motion, lenis smooth scroll).
+## Original problem
+Build an interior & civil work firm website that shows work rate, client projects etc.
+
+## Firm details (final)
+- Full name: KUMAVAT AIDANRAM Interiors
+- Founder: Aaidanram Kumawat
+- Founded: 1995 (31 years)
+- Head Office: A-1/304, Ram Sagar CHS Ltd, Mira Road East, Thane 401107
+- Branch Office: Opposite Fire Station, Near R-City Mall, Ghatkopar West, Mumbai 400086
+- Phone / WhatsApp: +91 98702 08351
+- Email: aidanramk@gmail.com
+- Turnover: FY 22-23 ₹1.5 Cr → FY 23-24 ₹1.8 Cr → FY 24-25 ₹2.0 Cr → FY 25-26 ₹3.5 Cr
+- Team: 25+ skilled craftspeople
+- Clients: 56 corporate & retail brands (Tagros, Jacobs, BNP Paribas, APOTEX, Nike Mumbai, GEP, SCOR, Pfizer, UTI, Godrej, TCS, HDFC, Reliance, etc.)
+- Projects delivered: 25,000+
+- Reply promise: 24 hours
 
 ## Architecture
-- Backend: FastAPI (server.py) with routes under /api — seed data for projects/rates/testimonials; MongoDB collection `inquiries` for contact form.
-- Frontend: React (CRA) with framer-motion + lenis (custom hook) + react-fast-marquee + sonner toasts. Tailwind CSS. Custom fonts: Cormorant Garamond + Manrope.
+- Backend: FastAPI (server.py), MongoDB `inquiries` collection, seed data for projects/rates/testimonials/clients
+- Frontend: React + framer-motion + Lenis smooth scroll (custom hook) + react-fast-marquee + sonner
+- Fonts: Cormorant Garamond (display) + Manrope (body/labels)
+- Palette: #f3f2ee warm off-white base, #121212 dark sections, #b24c38 terracotta accent
 
-## Implemented (2026-12)
-- Kinetic hero with masked line reveal + parallax image + stats strip
-- Editorial slow marquee (react-fast-marquee)
-- Three numbered manifesto chapters (01/02/03) with scroll reveals
-- Asymmetric Bento projects grid (6 cards, category filter: All/Residential/Commercial/Renovation/Civil, cursor "View Project" label)
-- Dark #121212 services rate card (8 items, Interior/Civil filter)
-- Testimonials carousel (3 clients, prev/next)
-- Contact form → POST /api/inquiries → sonner success/error toasts
-- Footer with mega serif logotype
-- Custom lenis smooth scroll hook (avoids React 19 hook mismatch with @studio-freight/react-lenis)
-- Numbers reflect "25K+ projects since 1995" per user
+## Sections
+1. Navbar (bold KUMAVAT AIDANRAM logo, About/Work/Services/Manifesto/Contact + Discuss CTA)
+2. Hero (kinetic reveal, real Tagros boardroom image, 4 stats: 25K+ / 50+ / 25+ / 31)
+3. Editorial marquee
+4. Tagline callout (storytellers of spaces...)
+5. About (founder image + 4-paragraph story + mini stats + CTA)
+6. Trusted By (56+ client logos marquee)
+7. Firm Profile (Quality + Professionalism cards, 24 hrs reply promise, 4-year turnover chart)
+8. Manifesto (3 numbered chapters with real project photos)
+9. Projects (12 real project cards with local photos, 6 category filters)
+10. Services & Rates (21 items across 5 categories with 2025 market rate ranges)
+11. Testimonials (6 client voices)
+12. Discuss Project (3 CTA cards: WhatsApp / Call / Email)
+13. Contact (2 offices, form → POST /api/inquiries)
+14. Footer
+15. Floating WhatsApp + Email actions
 
-## Backlog / Next steps
-- P1: Individual project detail pages (route `/work/:id`) with case-study photography
-- P1: Admin dashboard to CRUD projects & view inquiries
-- P2: Contact-form email notifications via Resend/SendGrid
-- P2: SEO metadata, sitemap, OG images
-- P2: Real project photography from studio
+## Backlog
+- Individual case-study pages at /work/:id
+- Admin dashboard to view inquiries
+- Email notifications on new inquiry
+- Real founder + team photography

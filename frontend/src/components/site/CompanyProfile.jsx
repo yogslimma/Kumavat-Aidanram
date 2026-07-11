@@ -95,7 +95,7 @@ export default function CompanyProfile() {
             <em className="italic text-[#b24c38]">on the record</em>.
           </h3>
           <p className="text-white/60 text-sm mt-4 max-w-xs leading-relaxed">
-            Turnover as per our firm's records, updated at the close of each
+            Turnover as per our firm&apos;s records, updated at the close of each
             financial year.
           </p>
         </div>

@@ -19,7 +19,7 @@ export default function DiscussProject() {
           transition={{ duration: 0.7, ease }}
           className="font-mono-label text-[#5e5e5a] mb-8"
         >
-          [ 08 / Let's Talk ]
+          [ 08 / Let&apos;s Talk ]
         </motion.p>
 
         <motion.h2
@@ -33,7 +33,7 @@ export default function DiscussProject() {
           <br />
           <em className="italic text-[#b24c38]">Have a room.</em>
           <br />
-          Let's talk about it.
+          Let&apos;s talk about it.
         </motion.h2>
 
         <motion.div
