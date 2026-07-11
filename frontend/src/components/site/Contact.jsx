@@ -77,8 +77,8 @@ export default function Contact() {
           </div>
 
           <div className="space-y-8">
-            <div>
-              <p className="font-mono-label text-white/50 mb-2">Studio</p>
+            <div data-testid="office-mira-road">
+              <p className="font-mono-label text-white/50 mb-2">Head Office · Mira Road</p>
               <p className="font-serif-display text-xl leading-snug">
                 A-1/304, Ram Sagar CHS Ltd,
                 <br />
@@ -89,22 +89,36 @@ export default function Contact() {
                 Thane — 401107, Maharashtra
               </p>
             </div>
+            <div data-testid="office-ghatkopar">
+              <p className="font-mono-label text-white/50 mb-2">Branch Office · Ghatkopar</p>
+              <p className="font-serif-display text-xl leading-snug">
+                Opposite Fire Station,
+                <br />
+                Near R-City Mall,
+                <br />
+                Ghatkopar West,
+                <br />
+                Mumbai — 400086, Maharashtra
+              </p>
+            </div>
             <div>
               <p className="font-mono-label text-white/50 mb-2">Reach</p>
               <a
                 href="mailto:aidanramk@gmail.com"
                 data-testid="contact-email-link"
-                className="font-serif-display text-xl hover-underline block"
+                className="font-serif-display text-xl hover-underline"
               >
                 aidanramk@gmail.com
               </a>
+              <br />
               <a
                 href="tel:+919870208351"
                 data-testid="contact-phone-link"
-                className="font-serif-display text-xl hover-underline block"
+                className="font-serif-display text-xl hover-underline"
               >
                 +91 98702 08351
               </a>
+              <br />
               <a
                 href="https://wa.me/919870208351?text=Hi%20Kumavat%20Aidanram%20Interiors%2C%20I%27d%20like%20to%20discuss%20a%20project."
                 target="_blank"

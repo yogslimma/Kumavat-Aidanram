@@ -329,6 +329,22 @@ async def get_company():
             "team_size": "25+",
         },
         "address": "A-1/304, Ram Sagar CHS Ltd, Mira Bhayandar Road, Ramdev Park, Behind Shiv Garden, Mira Road East, Thane — 401107, Maharashtra, India",
+        "addresses": [
+            {
+                "label": "Head Office · Mira Road",
+                "line1": "A-1/304, Ram Sagar CHS Ltd",
+                "line2": "Mira Bhayandar Road, Ramdev Park",
+                "line3": "Behind Shiv Garden, Mira Road East",
+                "line4": "Thane — 401107, Maharashtra",
+            },
+            {
+                "label": "Branch Office · Ghatkopar",
+                "line1": "Opposite Fire Station",
+                "line2": "Near R-City Mall",
+                "line3": "Ghatkopar West",
+                "line4": "Mumbai — 400086, Maharashtra",
+            },
+        ],
         "phone": "+91 98702 08351",
         "whatsapp": "919870208351",
         "email": "aidanramk@gmail.com",
