@@ -117,7 +117,7 @@ export default function Contact() {
             </div>
             <div>
               <p className="font-mono-label text-white/50 mb-2">Founder</p>
-              <p className="font-serif-display text-xl">Kamlesh Kumbhawat</p>
+              <p className="font-serif-display text-xl">Aaidanram Kumawat</p>
             </div>
           </div>
         </div>

@@ -62,7 +62,7 @@ export default function Projects() {
         </div>
         <div className="col-span-12 md:col-span-8">
           <h2 className="font-serif-display text-4xl md:text-6xl leading-[1.05] tracking-tighter">
-            Eight rooms in Mumbai, chosen from{" "}
+            Twelve rooms in Mumbai, chosen from{" "}
             <em className="italic text-[#b24c38]">twenty-five thousand</em>{" "}
             projects delivered since 1995.
           </h2>

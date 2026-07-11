@@ -91,8 +91,8 @@ export default function Hero() {
         <div className="col-span-12 md:col-span-8">
           <div className="relative overflow-hidden aspect-[16/10]">
             <motion.img
-              src="https://images.unsplash.com/photo-1564078516393-cf04bd966897"
-              alt="Featured interior"
+              src="/company/tagros-boardroom.jpg"
+              alt="Tagros Chemicals boardroom fit-out — Mumbai"
               style={{ y: imageY, scale: imageScale }}
               className="absolute inset-0 w-full h-full object-cover clip-mask-in"
               data-testid="hero-image"
@@ -116,9 +116,9 @@ export default function Hero() {
       >
         {[
           ["25K+", "Projects delivered"],
-          ["31", "Years in craft"],
-          ["4.2M", "Sq.ft executed"],
-          ["11", "Master craftsmen on staff"],
+          ["50+", "Companies served"],
+          ["25+", "Skilled craftspeople"],
+          ["31", "Years since 1995"],
         ].map(([num, label]) => (
           <div key={label} className="flex flex-col">
             <span className="font-serif-display text-5xl md:text-6xl">

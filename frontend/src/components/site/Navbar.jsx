@@ -2,10 +2,10 @@ import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const links = [
+  { label: "About", href: "#about" },
   { label: "Work", href: "#work" },
   { label: "Services", href: "#services" },
   { label: "Manifesto", href: "#manifesto" },
-  { label: "Studio", href: "#studio" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -53,11 +53,11 @@ export default function Navbar() {
           <div className="hidden md:flex items-center gap-6">
             <span className="font-mono-label text-[#5e5e5a]">EST. 1995</span>
             <a
-              href="#contact"
+              href="#discuss"
               data-testid="nav-cta"
               className="font-mono-label text-[#1a1a18] hover-underline"
             >
-              Start a Project →
+              Discuss a Project →
             </a>
           </div>
 

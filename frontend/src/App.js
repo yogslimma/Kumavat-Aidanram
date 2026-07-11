@@ -5,11 +5,13 @@ import useLenis from "@/hooks/useLenis";
 import Navbar from "@/components/site/Navbar";
 import Hero from "@/components/site/Hero";
 import EditorialMarquee from "@/components/site/EditorialMarquee";
+import About from "@/components/site/About";
 import Clients from "@/components/site/Clients";
 import Manifesto from "@/components/site/Manifesto";
 import Services from "@/components/site/Services";
 import Projects from "@/components/site/Projects";
 import Testimonials from "@/components/site/Testimonials";
+import DiscussProject from "@/components/site/DiscussProject";
 import Contact from "@/components/site/Contact";
 import Footer from "@/components/site/Footer";
 import FloatingActions from "@/components/site/FloatingActions";
@@ -28,11 +30,13 @@ function App() {
       <main>
         <Hero />
         <EditorialMarquee />
+        <About />
         <Clients />
         <Manifesto />
         <Projects />
         <Services />
         <Testimonials />
+        <DiscussProject />
         <Contact />
       </main>
       <Footer />

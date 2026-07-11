@@ -5,23 +5,23 @@ const chapters = [
   {
     num: "01",
     title: "Storytellers of Space",
-    body: "We are storytellers of spaces, creators of atmospheres, and builders of dreams. Every project begins with a brief — and ends with a room that carries its client's character.",
-    image: "https://images.pexels.com/photos/3964666/pexels-photo-3964666.jpeg",
-    caption: "Jacobs office · Mumbai site, 2024",
+    body: "We are storytellers of spaces, creators of atmospheres, and builders of dreams. Every project begins with a client's brief — and ends with a room that carries their character.",
+    image: "/company/gep-cafeteria.jpg",
+    caption: "GEP Cafeteria · Airoli, Navi Mumbai",
   },
   {
     num: "02",
     title: "Quality, Not Compromise",
-    body: "Our tradespeople are among the most experienced in Mumbai. Thorough preparation, correct application, and full technical support from top manufacturers — nothing less makes it onto our sites.",
-    image: "https://images.pexels.com/photos/37779771/pexels-photo-37779771.jpeg",
-    caption: "Site inspection · Tagros Corporate HQ",
+    body: "Our 25-strong team includes some of the most experienced tradespeople in Mumbai. Thorough preparation, correct application, and full technical support from top manufacturers — nothing less makes it onto our sites.",
+    image: "/company/construction.jpg",
+    caption: "Site quality inspection · Mumbai project",
   },
   {
     num: "03",
     title: "Professionalism as Habit",
     body: "A trained team including administration keeps every project on time, on scope and on budget. We work efficiently on site — and always leave it tidier than we found it.",
-    image: "https://images.pexels.com/photos/13068366/pexels-photo-13068366.jpeg",
-    caption: "BNP Paribas reception · Mumbai",
+    image: "/company/jacobs-office.jpg",
+    caption: "Jacobs Open Studio · Mumbai",
   },
 ];
 
