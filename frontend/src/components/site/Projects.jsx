@@ -3,7 +3,7 @@ import { motion, useMotionValue, useSpring } from "framer-motion";
 import { fetchProjects } from "@/lib/api";
 
 const ease = [0.76, 0, 0.24, 1];
-const CATEGORIES = ["All", "Residential", "Commercial", "Renovation", "Civil"];
+const CATEGORIES = ["All", "Corporate", "Retail", "Residential", "Hospitality", "Civil"];
 
 // Bento span map for asymmetry
 const SPANS = [
@@ -62,9 +62,9 @@ export default function Projects() {
         </div>
         <div className="col-span-12 md:col-span-8">
           <h2 className="font-serif-display text-4xl md:text-6xl leading-[1.05] tracking-tighter">
-            Six rooms and a warehouse, chosen from{" "}
+            Eight rooms in Mumbai, chosen from{" "}
             <em className="italic text-[#b24c38]">twenty-five thousand</em>{" "}
-            completed projects since 1995.
+            projects delivered since 1995.
           </h2>
         </div>
       </div>
@@ -126,7 +126,7 @@ export default function Projects() {
                   {p.title}
                 </div>
                 <div className="font-mono-label text-[#5e5e5a] mt-1">
-                  {p.category} · {p.location}
+                  {p.client ? `${p.client} · ` : ""}{p.category} · {p.location}
                 </div>
               </div>
               <div className="font-mono-label text-[#5e5e5a] shrink-0">

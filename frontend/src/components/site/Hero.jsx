@@ -44,8 +44,8 @@ export default function Hero() {
         transition={{ delay: 0.3, duration: 0.8, ease }}
         className="flex items-center justify-between font-mono-label text-[#5e5e5a]"
       >
-        <span>[ Studio No. 07 — Est. Rajasthan ]</span>
-        <span className="hidden sm:inline">Civil ✦ Interior ✦ Restoration</span>
+        <span>[ Studio No. 07 — Mira Road, Thane ]</span>
+        <span className="hidden sm:inline">Interior ✦ Painting ✦ Electrical ✦ Tiles ✦ Flooring ✦ Civil</span>
         <span>2026 — Portfolio Vol. IX</span>
       </motion.div>
 
@@ -79,11 +79,11 @@ export default function Hero() {
         >
           <p className="font-mono-label text-[#5e5e5a] mb-4">[ 01 / Foundation ]</p>
           <p className="text-[15px] md:text-base leading-relaxed text-[#1a1a18] max-w-sm">
-            We are Kumavat Aidanram — a civil &amp; interior atelier building
-            residences, ateliers and industrial shells across Rajasthan.
-            Thirty-one years of work,{" "}
+            We are storytellers of spaces, creators of atmospheres, and
+            builders of dreams. Our journey began with a singular vision — to
+            transform ordinary spaces into{" "}
             <em className="font-serif-display italic text-[#b24c38]">
-              one measured line at a time.
+              extraordinary experiences.
             </em>
           </p>
         </motion.div>
@@ -98,10 +98,10 @@ export default function Hero() {
               data-testid="hero-image"
             />
             <div className="absolute bottom-4 left-4 md:bottom-6 md:left-6 text-[#f3f2ee] font-mono-label">
-              Villa Serai — Udaipur, 2024
+              Tagros Corporate HQ — Mumbai, 2024
             </div>
             <div className="absolute top-4 right-4 md:top-6 md:right-6 text-[#f3f2ee] font-mono-label">
-              [ N 24.5854° / E 73.7125° ]
+              [ N 19.2807° / E 72.8544° ]
             </div>
           </div>
         </div>

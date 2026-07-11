@@ -5,12 +5,14 @@ import useLenis from "@/hooks/useLenis";
 import Navbar from "@/components/site/Navbar";
 import Hero from "@/components/site/Hero";
 import EditorialMarquee from "@/components/site/EditorialMarquee";
+import Clients from "@/components/site/Clients";
 import Manifesto from "@/components/site/Manifesto";
 import Services from "@/components/site/Services";
 import Projects from "@/components/site/Projects";
 import Testimonials from "@/components/site/Testimonials";
 import Contact from "@/components/site/Contact";
 import Footer from "@/components/site/Footer";
+import FloatingActions from "@/components/site/FloatingActions";
 
 import "@/App.css";
 
@@ -26,6 +28,7 @@ function App() {
       <main>
         <Hero />
         <EditorialMarquee />
+        <Clients />
         <Manifesto />
         <Projects />
         <Services />
@@ -33,6 +36,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <FloatingActions />
       <Toaster
         position="bottom-right"
         toastOptions={{

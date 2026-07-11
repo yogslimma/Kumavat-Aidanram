@@ -46,10 +46,10 @@ export default function Footer() {
 
       <div className="mt-16 pt-8 border-t border-white/10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
         <p className="font-mono-label text-white/40">
-          © 2026 Kumavat Aidanram Studio · All rights reserved
+          © 2026 Kumavat Aidanram Interiors · All rights reserved
         </p>
         <p className="font-mono-label text-white/40">
-          A studio in Bhilwara · Rajasthan · India
+          Mira Road · Thane · Mumbai · Maharashtra · India
         </p>
       </div>
     </footer>

@@ -12,7 +12,7 @@ export default function Services() {
     fetchRates().then(setRates).catch(() => setRates([]));
   }, []);
 
-  const categories = ["All", "Interior", "Civil"];
+  const categories = ["All", "Interior", "Painting", "Electrical", "Flooring", "Civil"];
   const filtered = filter === "All" ? rates : rates.filter((r) => r.category === filter);
 
   return (

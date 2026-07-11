@@ -6,11 +6,13 @@ import { toast } from "sonner";
 const ease = [0.76, 0, 0.24, 1];
 
 const projectTypes = [
-  "Residential Interior",
-  "Commercial Interior",
+  "Interior Design (Corporate)",
+  "Interior Design (Residential)",
+  "Painting Work",
+  "Electrical Work",
+  "Tiles & Flooring",
   "Civil Construction",
-  "Renovation / Restoration",
-  "Turnkey Project",
+  "Turnkey Fit-out",
 ];
 
 const budgets = [
@@ -78,30 +80,44 @@ export default function Contact() {
             <div>
               <p className="font-mono-label text-white/50 mb-2">Studio</p>
               <p className="font-serif-display text-xl leading-snug">
-                07, Karkhana Road,
+                A-1/304, Ram Sagar CHS Ltd,
                 <br />
-                Bhilwara — 311001,
+                Mira Bhayandar Road, Ramdev Park,
                 <br />
-                Rajasthan, India
+                Behind Shiv Garden, Mira Road East,
+                <br />
+                Thane — 401107, Maharashtra
               </p>
             </div>
             <div>
               <p className="font-mono-label text-white/50 mb-2">Reach</p>
               <a
-                href="mailto:hello@kumavataidanram.in"
+                href="mailto:aidanramk@gmail.com"
                 data-testid="contact-email-link"
-                className="font-serif-display text-xl hover-underline"
+                className="font-serif-display text-xl hover-underline block"
               >
-                hello@kumavataidanram.in
+                aidanramk@gmail.com
               </a>
-              <br />
               <a
-                href="tel:+919829000000"
+                href="tel:+919870208351"
                 data-testid="contact-phone-link"
-                className="font-serif-display text-xl hover-underline"
+                className="font-serif-display text-xl hover-underline block"
               >
-                +91 98290 00000
+                +91 98702 08351
               </a>
+              <a
+                href="https://wa.me/919870208351?text=Hi%20Kumavat%20Aidanram%20Interiors%2C%20I%27d%20like%20to%20discuss%20a%20project."
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="contact-whatsapp-link"
+                className="font-mono-label text-[#25D366] mt-3 inline-block hover-underline"
+              >
+                Chat on WhatsApp →
+              </a>
+            </div>
+            <div>
+              <p className="font-mono-label text-white/50 mb-2">Founder</p>
+              <p className="font-serif-display text-xl">Kamlesh Kumbhawat</p>
             </div>
           </div>
         </div>

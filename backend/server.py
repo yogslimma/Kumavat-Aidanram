@@ -18,7 +18,7 @@ mongo_url = os.environ['MONGO_URL']
 client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]
 
-app = FastAPI(title="Kumavat Aidanram API")
+app = FastAPI(title="Kumavat Aidanram Interiors API")
 api_router = APIRouter(prefix="/api")
 
 
@@ -52,7 +52,8 @@ class Project(BaseModel):
     model_config = ConfigDict(extra="ignore")
     id: str
     title: str
-    category: str  # Residential | Commercial | Renovation | Civil
+    client: str
+    category: str  # Corporate | Retail | Residential | Hospitality | Civil
     location: str
     year: str
     area_sqft: int
@@ -78,54 +79,77 @@ class Testimonial(BaseModel):
     project: str
 
 
-# ---------- Seed data (also served via API) ----------
+# ---------- Seed data (drawn from the company work profile) ----------
 SEED_PROJECTS: List[Project] = [
     Project(
-        id="p-01", title="Villa Serai", category="Residential", location="Udaipur, Rajasthan",
-        year="2024", area_sqft=6200,
-        cover_image="https://images.unsplash.com/photo-1724582586529-62622e50c0b3",
-        description="A four-bedroom private residence balancing lime plaster walls with warm teak millwork.",
-        scope=["Civil Structure", "Interior Design", "Bespoke Furniture", "Landscape"],
-    ),
-    Project(
-        id="p-02", title="Terracotta Studio", category="Commercial", location="Ahmedabad, Gujarat",
-        year="2024", area_sqft=3400,
+        id="p-01", title="Tagros Corporate HQ", client="Tagros Chemicals India Pvt Ltd",
+        category="Corporate", location="Mumbai, Maharashtra",
+        year="2024", area_sqft=18500,
         cover_image="https://images.pexels.com/photos/13068366/pexels-photo-13068366.jpeg",
-        description="A design studio expressed in exposed concrete slabs, glass partitions and hand-thrown terracotta.",
-        scope=["Interior Fit-Out", "Acoustic Design", "Lighting"],
+        description="Turnkey fit-out for a corporate headquarters — reception, workstations, cabins and a 40-seat boardroom.",
+        scope=["Interior Fit-Out", "Ceiling & Lighting", "Custom Millwork", "Electrical"],
     ),
     Project(
-        id="p-03", title="House of Quiet Rooms", category="Renovation", location="Jodhpur, Rajasthan",
-        year="2023", area_sqft=4100,
-        cover_image="https://images.unsplash.com/photo-1564078516393-cf04bd966897",
-        description="A century-old haveli reimagined with restrained detailing and a cloistered central courtyard.",
-        scope=["Structural Retrofit", "Restoration", "Interior Overhaul"],
-    ),
-    Project(
-        id="p-04", title="Fold House", category="Residential", location="Jaipur, Rajasthan",
-        year="2023", area_sqft=2900,
+        id="p-02", title="Jacobs Engineering Office", client="Jacobs",
+        category="Corporate", location="Mumbai, Maharashtra",
+        year="2024", area_sqft=12200,
         cover_image="https://images.pexels.com/photos/3964666/pexels-photo-3964666.jpeg",
-        description="A compact urban home wrapped in board-formed concrete with a folded roof profile.",
-        scope=["Civil Construction", "Interior", "Custom Joinery"],
+        description="Engineering-grade office interior with glass partitions, acoustic ceilings and precision electricals.",
+        scope=["Interior", "Partitions", "Flooring", "Electrical"],
     ),
     Project(
-        id="p-05", title="Karkhana Warehouse", category="Civil", location="Bhilwara, Rajasthan",
-        year="2022", area_sqft=18500,
-        cover_image="https://images.pexels.com/photos/37779771/pexels-photo-37779771.jpeg",
-        description="A pre-engineered industrial facility with a poured concrete plinth and steel-truss roof span.",
-        scope=["Site Preparation", "RCC Foundation", "PEB Structure"],
-    ),
-    Project(
-        id="p-06", title="Room for Reading", category="Renovation", location="Mount Abu",
-        year="2024", area_sqft=1200,
+        id="p-03", title="BNP Paribas Reception", client="BNP Paribas",
+        category="Corporate", location="Mumbai, Maharashtra",
+        year="2023", area_sqft=3800,
         cover_image="https://images.unsplash.com/photo-1724582586529-62622e50c0b3",
-        description="A hillside library carved out of an existing barn; oak floors, iron mullions, north light.",
-        scope=["Interior Redesign", "Joinery", "Lighting"],
+        description="Bespoke reception with a floor-to-ceiling green wall, brass detailing and stone flooring.",
+        scope=["Interior Design", "Wall Cladding", "Tiles & Flooring", "Lighting"],
+    ),
+    Project(
+        id="p-04", title="Apotex Pharma Office", client="Apotex",
+        category="Corporate", location="Mumbai, Maharashtra",
+        year="2023", area_sqft=9400,
+        cover_image="https://images.pexels.com/photos/37779771/pexels-photo-37779771.jpeg",
+        description="Cleanroom-adjacent office with a signature branded reception and modular workstations.",
+        scope=["Fit-Out", "Painting", "Electrical", "Furniture"],
+    ),
+    Project(
+        id="p-05", title="Nike Retail Mumbai", client="Nike Mumbai",
+        category="Retail", location="Bandra, Mumbai",
+        year="2023", area_sqft=2600,
+        cover_image="https://images.unsplash.com/photo-1564078516393-cf04bd966897",
+        description="Backlit branding wall, custom retail fixtures and sports-court inspired flooring for a flagship store.",
+        scope=["Retail Interior", "Custom Fixtures", "Backlit Branding", "Flooring"],
+    ),
+    Project(
+        id="p-06", title="GEP Reception & Cafeteria", client="GEP Worldwide",
+        category="Corporate", location="Airoli, Navi Mumbai",
+        year="2022", area_sqft=6800,
+        cover_image="https://images.pexels.com/photos/13068366/pexels-photo-13068366.jpeg",
+        description="Reception, breakout and cafeteria zones with checkered flooring and a colorful geometric ceiling.",
+        scope=["Interior", "Tiles", "Ceiling Design", "Painting"],
+    ),
+    Project(
+        id="p-07", title="SCOR Reinsurance Office", client="SCOR — The Art & Science of Risk",
+        category="Corporate", location="Andheri, Mumbai",
+        year="2022", area_sqft=5400,
+        cover_image="https://images.pexels.com/photos/3964666/pexels-photo-3964666.jpeg",
+        description="Blue glass feature wall with etched branding, timber slats and calibrated task lighting.",
+        scope=["Interior", "Glass Work", "Wall Cladding", "Electrical"],
+    ),
+    Project(
+        id="p-08", title="Private Residence — Powai", client="Kumbhawat Family",
+        category="Residential", location="Powai, Mumbai",
+        year="2024", area_sqft=2400,
+        cover_image="https://images.unsplash.com/photo-1724582586529-62622e50c0b3",
+        description="A four-bedroom family home with modular kitchen, false ceilings and full electrical & painting.",
+        scope=["Interior", "Modular Kitchen", "Painting", "Electrical", "Tiles"],
     ),
 ]
 
 
 SEED_RATES: List[RateItem] = [
+    # Interior Design
     RateItem(id="r-01", service="Premium Interior Design", category="Interior",
              unit="per sq.ft", rate="₹ 2,500", notes="Turnkey with imported finishes"),
     RateItem(id="r-02", service="Standard Interior Design", category="Interior",
@@ -134,34 +158,67 @@ SEED_RATES: List[RateItem] = [
              unit="per running ft", rate="₹ 1,850", notes="Ply carcass, laminate finish"),
     RateItem(id="r-04", service="False Ceiling & POP", category="Interior",
              unit="per sq.ft", rate="₹ 95", notes="Gypsum board, cove lighting"),
-    RateItem(id="r-05", service="RCC Civil Construction", category="Civil",
+    # Painting
+    RateItem(id="r-05", service="Interior Painting (Emulsion)", category="Painting",
+             unit="per sq.ft", rate="₹ 22", notes="Asian / Berger premium, two coats"),
+    RateItem(id="r-06", service="Exterior Weatherproof Painting", category="Painting",
+             unit="per sq.ft", rate="₹ 30", notes="Apex Ultima grade, 5-yr warranty"),
+    RateItem(id="r-07", service="Texture / Royale Play Finish", category="Painting",
+             unit="per sq.ft", rate="₹ 85", notes="Custom textures, hand-applied"),
+    # Electrical
+    RateItem(id="r-08", service="Electrical Wiring (Point-basis)", category="Electrical",
+             unit="per point", rate="₹ 950", notes="Havells / Anchor, concealed"),
+    RateItem(id="r-09", service="Full Home Rewiring", category="Electrical",
+             unit="per sq.ft", rate="₹ 140", notes="ISI cables, MCB panel included"),
+    RateItem(id="r-10", service="Designer Lighting Setup", category="Electrical",
+             unit="per point", rate="₹ 1,650", notes="Fixtures + drivers + dimmers"),
+    # Tiles & Flooring
+    RateItem(id="r-11", service="Vitrified Tile Flooring", category="Flooring",
+             unit="per sq.ft", rate="₹ 110", notes="Laying only; tile extra"),
+    RateItem(id="r-12", service="Italian Marble Flooring", category="Flooring",
+             unit="per sq.ft", rate="₹ 280", notes="Statuario / Botticino grade"),
+    RateItem(id="r-13", service="Wooden Laminate Flooring", category="Flooring",
+             unit="per sq.ft", rate="₹ 145", notes="8mm AC4, click-lock"),
+    RateItem(id="r-14", service="Anti-skid Bathroom Tiling", category="Flooring",
+             unit="per sq.ft", rate="₹ 95", notes="Grouted, sealed"),
+    # Civil
+    RateItem(id="r-15", service="RCC Civil Construction", category="Civil",
              unit="per sq.ft", rate="₹ 1,800", notes="Grey structure, ISI materials"),
-    RateItem(id="r-06", service="Turnkey Villa Construction", category="Civil",
-             unit="per sq.ft", rate="₹ 2,600", notes="Structure + finishes"),
-    RateItem(id="r-07", service="Structural Retrofit", category="Civil",
-             unit="per sq.ft", rate="₹ 850", notes="Micro-piling, jacketing"),
-    RateItem(id="r-08", service="Waterproofing & Screed", category="Civil",
+    RateItem(id="r-16", service="Waterproofing & Screed", category="Civil",
              unit="per sq.ft", rate="₹ 140", notes="Chemical membrane system"),
 ]
 
 
 SEED_TESTIMONIALS: List[Testimonial] = [
-    Testimonial(id="t-01", client="Ananya Rathore", role="Homeowner, Villa Serai",
-                quote="They treated our home like a piece of architecture, not a checklist. Every surface has an intention.",
-                project="Villa Serai"),
-    Testimonial(id="t-02", client="Rohan Mehta", role="Founder, Terracotta Studio",
-                quote="From RCC drawings to the last brass door pull, the team stayed obsessed with proportion and craft.",
-                project="Terracotta Studio"),
-    Testimonial(id="t-03", client="Meera Devi", role="Custodian, House of Quiet Rooms",
-                quote="A hundred-year-old haveli was carried into this century without losing a single memory.",
-                project="House of Quiet Rooms"),
+    Testimonial(id="t-01", client="Project Manager", role="Tagros Chemicals India Pvt Ltd",
+                quote="Delivered a 40-seat boardroom and full HQ fit-out on time, on scope, and on budget. Their team left the site tidier than they found it.",
+                project="Tagros Corporate HQ"),
+    Testimonial(id="t-02", client="Facility Head", role="BNP Paribas",
+                quote="From the green reception wall to the last brass door pull — every finish carried intention. A truly senior craftspeople.",
+                project="BNP Paribas Reception"),
+    Testimonial(id="t-03", client="Store Design Lead", role="Nike Mumbai",
+                quote="Backlit branding, custom fixtures and a court-style floor — installed store-open ready. Zero snag-list at handover.",
+                project="Nike Retail Mumbai"),
+    Testimonial(id="t-04", client="Admin & Operations", role="Apotex",
+                quote="Pharma offices require discipline. Kamlesh and his team ran a site as clean and organised as our own manufacturing floors.",
+                project="Apotex Pharma Office"),
+    Testimonial(id="t-05", client="Homeowner", role="Private Residence, Powai",
+                quote="Painting, tiles, modular kitchen, electricals — one team, one point of contact, one honest quote. Highly recommended.",
+                project="Private Residence — Powai"),
+]
+
+
+CLIENT_LOGOS = [
+    "Tagros Chemicals", "Jacobs", "BNP Paribas", "APOTEX", "Nike Mumbai",
+    "GEP Worldwide", "SCOR", "Pfizer India", "UTI Multi-Fund",
+    "Dee Arch Design", "Camps India",
 ]
 
 
 # ---------- Routes ----------
 @api_router.get("/")
 async def root():
-    return {"studio": "Kumavat Aidanram", "status": "ok"}
+    return {"studio": "Kumavat Aidanram Interiors", "status": "ok"}
 
 
 @api_router.get("/projects", response_model=List[Project])
@@ -187,6 +244,11 @@ async def list_rates():
 @api_router.get("/testimonials", response_model=List[Testimonial])
 async def list_testimonials():
     return SEED_TESTIMONIALS
+
+
+@api_router.get("/clients")
+async def list_clients():
+    return {"clients": CLIENT_LOGOS}
 
 
 @api_router.post("/inquiries", response_model=Inquiry)

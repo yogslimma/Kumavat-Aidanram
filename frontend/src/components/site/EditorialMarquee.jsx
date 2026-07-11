@@ -2,11 +2,11 @@ import React from "react";
 import Marquee from "react-fast-marquee";
 
 const words = [
-  "Kumavat Aidanram",
-  "Civil & Interior Excellence",
-  "Rajasthan · India",
-  "Since 1998",
-  "Structures worth remembering",
+  "Kumavat Aidanram Interiors",
+  "Interior · Painting · Electrical",
+  "Tiles · Flooring · Civil",
+  "Mira Road · Thane · Mumbai",
+  "Since 1995",
 ];
 
 export default function EditorialMarquee() {

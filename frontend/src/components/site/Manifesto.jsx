@@ -4,24 +4,24 @@ import { motion } from "framer-motion";
 const chapters = [
   {
     num: "01",
-    title: "The Foundation",
-    body: "Civil work is the silent grammar of every good room. We begin below ground — with load paths, waterproofing, and joints that must never be seen again to be trusted.",
+    title: "Storytellers of Space",
+    body: "We are storytellers of spaces, creators of atmospheres, and builders of dreams. Every project begins with a brief — and ends with a room that carries its client's character.",
     image: "https://images.pexels.com/photos/3964666/pexels-photo-3964666.jpeg",
-    caption: "Board-formed RCC · Bhilwara site, 2022",
+    caption: "Jacobs office · Mumbai site, 2024",
   },
   {
     num: "02",
-    title: "Of Hand & Machine",
-    body: "We keep eleven master craftsmen on staff — plasterers, joiners, stone masons. Machines finish, but hands still decide what a wall feels like at shoulder height.",
+    title: "Quality, Not Compromise",
+    body: "Our tradespeople are among the most experienced in Mumbai. Thorough preparation, correct application, and full technical support from top manufacturers — nothing less makes it onto our sites.",
     image: "https://images.pexels.com/photos/37779771/pexels-photo-37779771.jpeg",
-    caption: "Studio site visit · Karkhana warehouse",
+    caption: "Site inspection · Tagros Corporate HQ",
   },
   {
     num: "03",
-    title: "Restraint as Luxury",
-    body: "The most expensive material in our palette is empty space. A room that breathes needs fewer objects, better proportions, and light that arrives at the right hour.",
+    title: "Professionalism as Habit",
+    body: "A trained team including administration keeps every project on time, on scope and on budget. We work efficiently on site — and always leave it tidier than we found it.",
     image: "https://images.pexels.com/photos/13068366/pexels-photo-13068366.jpeg",
-    caption: "Terracotta Studio · Ahmedabad interior",
+    caption: "BNP Paribas reception · Mumbai",
   },
 ];
 
