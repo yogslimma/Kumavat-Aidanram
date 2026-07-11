@@ -95,8 +95,8 @@ export default function CompanyProfile() {
             <em className="italic text-[#b24c38]">on the record</em>.
           </h3>
           <p className="text-white/60 text-sm mt-4 max-w-xs leading-relaxed">
-            Growth stated verbatim from our official Company Work Profile,
-            2025 edition.
+            Turnover reported from the studio's own books, updated at the
+            close of each financial year.
           </p>
         </div>
 

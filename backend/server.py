@@ -79,7 +79,7 @@ class Testimonial(BaseModel):
     project: str
 
 
-# ---------- Real project data (photos from company work profile) ----------
+# ---------- Real project data ----------
 SEED_PROJECTS: List[Project] = [
     Project(
         id="p-01", title="Tagros Corporate HQ", client="Tagros Chemicals India Pvt Ltd",
